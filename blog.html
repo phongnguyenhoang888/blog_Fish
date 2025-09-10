@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog</title>
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/blog/image/logo.jpg"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/blog/image/logo.jpg"
+    />
+    <!-- hoặc SVG -->
+    <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--  hộp thông báo -->
+    <section>
+      <div id="notification" class="notification">
+        <span id="message">Đây là thông báo!</span>
+        <span class="close-btn">&times;</span>
+      </div>
+    </section>
+    <!-- listx -->
+    <section>
+      <!--  -->
+      <!-- Overlay -->
+      <!-- Overlay -->
+      <!-- //<div id="overlay" class="overlay"></div> -->
+
+      <!-- Banner / Popup -->
+      <!-- <div id="welcome-banner" class="banner">
+        <button id="close-banner" class="close-btn">&times;</button>
+        <h2>Welcome to Our Website!</h2>
+        <img src="image/logo.jpg" alt="" />
+        <p>Enjoy your visit.</p>
+      </div> -->
+    </section>
+    <!-- khi kick hiện login -->
+    <!-- Nút login -->
+    <section>
+      <!-- Overlay -->
+      <!-- <div id="overlay" class="overlay"></div> -->
+      <!-- Form login -->
+      <div id="login-form" class="login-form">
+        <button id="close-login" class="close-btn">&times;</button>
+        <h2>Login</h2>
+        <form>
+          <label for="">Nhập email Or Số điện thoại</label>
+          <input type="email" placeholder="Email" required /><br /><br />
+          <label for="">Nhập email Or Số điện thoại</label>
+          <input type="password" placeholder="Password" required /><br /><br />
+          <button type="submit">Login</button>
+        </form>
+        <a class="resetpass btn" href="">Quên Mật Khẩu</a>
+        <a class="resetpass btn" id="open-register" href="javascript:void(0)"
+          >Đăng ký tài khoản</a
+        >
+      </div>
+      <!--  -->
+      <!-- form register -->
+      <div id="register-form" class="register-form">
+        <button id="close-login" class="close-btn">&times;</button>
+        <h2>Register</h2>
+        <form>
+          <label for="">Nhập Tên Người dùng</label>
+          <input type="name" placeholder="name" required /><br /><br />
+          <label for="">Nhập email Or Số điện thoại</label>
+          <input type="email" placeholder="Email" required /><br /><br />
+          <label for="">Nhập Pass</label>
+          <input type="password" placeholder="Password" required /><br /><br />
+          <label for="">Nhập lại Pass</label>
+          <input type="password" placeholder="Password" required /><br /><br />
+          <button type="submit">Login</button>
+        </form>
+        <a class="resetpass btn" href="">Quên Mật Khẩu</a>
+        <a class="resetpass btn" id="open-login" href="javascript:void(0)"
+          >Đăng nhập</a
+        >
+      </div>
+    </section>
+    <!-- list đầu -->
+    <div class="header">
+      <div class="container">
+        <div class="intro">
+          <div class="intro-left">
+            <p><i class="fa-solid fa-envelope"></i> Admin@gmail.com</p>
+            <p>
+              <i class="fa-solid fa-location-dot"></i> Đại Nghĩa, Đại Lộc, Quảng
+              Nam
+            </p>
+          </div>
+          <div class="intro-right">
+            <a href=""><i class="fa-brands fa-facebook"></i></a>
+            <a href=""><i class="fa-brands fa-square-instagram"></i></a>
+            <a href=""><i class="fa-brands fa-tiktok"></i></a>
+            <a href=""><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="sss">
+          <div class="left">
+            <a href="index.html"
+              ><img class="logo" src="image/logo.jpg" alt=""
+            /></a>
+            <nav class="menu">
+              <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+              <a href="blog.html">Blog</a>
+              <a href="#">Mục Yêu Thích</a>
+              <a href="#">Pages</a>
+              <a href="#">Cart(3)</a>
+            </nav>
+          </div>
+
+          <div class="login">
+            <a id="login-btn" href=""
+              ><i class="fa-solid fa-right-to-bracket"></i> Login</a
+            >
+            <a id="register-btn" href=""
+              ><i class="fa-solid fa-right-to-bracket"></i> Register</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- content -->
+    
+   <section class="ps">
+  <!-- Cột bài viết -->
+  <div class="posts">
+    <h1>Top Bài Viết</h1>
+    <div class="pts">
+      <div class="pts-con">
+        <div class="pts-header">
+          <img src="image/logo.jpg" alt="author">
+          <span>Amit Das · 4 days ago</span>
+        </div>
+        <h2 class="pts-title">Your portfolio is stopping you from geting that job</h2>
+        <p class="pts-desc">
+          An intense way to learn about the process and practice your designs skills...
+        </p>
+        <div class="pts-footer">
+          <span class="tag">Portfolio</span>
+          <span>· 3 min read</span>
+          <span>· Selected for you</span>
+           <a href=""  class="pts-rgiht btn "> Xem <i class="fa-solid fa-arrow-right"></i> </a>
+            <a href=""  class="pts-love"> <i class="fa-regular fa-heart"></i>  </a>
+            <a href="#" hidden class="pts-love">
+                <i class="fa-solid fa-heart"></i>
+            </a>
+        </div>
+      </div>
+      <div class="pts-image">
+        <img src="image/banner.jpg" alt="logo">
+      </div>
+    </div>
+    <div class="pts">
+      <div class="pts-con">
+        <div class="pts-header">
+          <img src="image/logo.jpg" alt="author">
+          <span>Amit Das · 4 days ago</span>
+        </div>
+        <h2 class="pts-title">Your portfolio is stopping you from geting that job</h2>
+        <p class="pts-desc">
+          An intense way to learn about the process and practice your designs skills...
+        </p>
+        <div class="pts-footer">
+          <span class="tag">Portfolio</span>
+          <span>· 3 min read</span>
+          <span>· Selected for you</span>
+           <a href=""  class="pts-rgiht btn "> Xem <i class="fa-solid fa-arrow-right"></i> </a>
+            <a href=""  class="pts-love"> <i class="fa-regular fa-heart"></i>  </a>
+            <a href="#" hidden class="pts-love">
+                <i class="fa-solid fa-heart"></i>
+            </a>
+        </div>
+      </div>
+      <div class="pts-image">
+        <img src="image/banner.jpg" alt="logo">
+      </div>
+    </div>
+    <div class="pts">
+      <div class="pts-con">
+        <div class="pts-header">
+          <img src="image/logo.jpg" alt="author">
+          <span>Amit Das · 4 days ago</span>
+        </div>
+        <h2 class="pts-title">Your portfolio is stopping you from geting that job</h2>
+        <p class="pts-desc">
+          An intense way to learn about the process and practice your designs skills...
+        </p>
+        <div class="pts-footer">
+          <span class="tag">Portfolio</span>
+          <span>· 3 min read</span>
+          <span>· Selected for you</span>
+            <a href=""  class="pts-rgiht btn "> Xem <i class="fa-solid fa-arrow-right"></i> </a>
+            <a href=""  class="pts-love"> <i class="fa-regular fa-heart"></i>  </a>
+            <a href="#" hidden class="pts-love">
+                <i class="fa-solid fa-heart"></i>
+            </a>
+
+        </div>
+       
+      </div>
+      <div class="pts-image">
+        <img src="image/banner.jpg" alt="logo">
+      </div>
+    </div>
+
+    <!-- thêm nhiều .pts khác ở đây -->
+  </div>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <button class="btn-premium">Get unlimited access</button>
+    <div class="search-box">
+      <i class="fa fa-search"></i>
+      <input type="text" placeholder="Search">
+    </div>
+    <div class="reading">
+      <h4><span class="dot"></span> What We’re Reading Today</h4>
+      <div class="reading-item">
+        <img src="image/avatar.jpg" alt="Amit">
+        <div>
+          <span class="author">Amit Das</span>
+          <p class="title">Your portfolio is stopping you from getting that job</p>
+        </div>
+      </div>
+      <a href="#" class="see-all">See the full list</a>
+    </div>
+    <div class="topics">
+      <h4>Recommended Topic</h4>
+      <div class="topic-tags">
+        <span>Technology</span>
+        <span>Money</span>
+        <span>Business</span>
+        <span>Productivity</span>
+         <span>Productivity</span>
+          <span>api</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+   
+  <div id="notify" style="position:fixed; bottom:20px; right:20px; 
+    background:#333; color:#fff; padding:10px 15px; 
+    border-radius:5px; display:none; z-index:999;">
+</div>
+   
+  </body>
+  <!-- Nhúng jQuery từ CDN của jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+
+  <script>
+    
+
+$(document).ready(function() {
+  $(".pts-love").click(function(e) {
+    e.preventDefault();
+
+    var layicon = $(this).find("i"); // lấy icon trong nút
+
+    // Nếu đang là tim rỗng thì đổi thành tim đầy
+    if (layicon.hasClass("fa-regular")) {
+      layicon.removeClass("fa-regular").addClass("fa-solid");
+      
+    } 
+    // Nếu đang là tim đầy thì đổi lại thành tim rỗng
+    else {
+      layicon.removeClass("fa-solid").addClass("fa-regular");
+      
+    }
+  });
+});
+
+
+
+    // Hiển thị banner ngay khi load trang
+    $(document).ready(function () {
+      // Hiển thị banner + overlay khi load trang
+      $("#overlay, #welcome-banner").show(500);
+
+      // Click nút tắt
+      $("#close-banner").click(function () {
+        $("#overlay, #welcome-banner").fadeOut(500);
+      });
+
+      // Click ngoài banner (overlay) cũng tắt
+      $("#overlay").click(function () {
+        $("#overlay, #welcome-banner").fadeOut(500);
+      });
+    });
+    $(document).ready(function () {
+      // mở form login
+      $("#login-btn").click(function (e) {
+        e.preventDefault();
+        $("#register-form").hide();
+        $("#login-form").show(300);
+      });
+
+      // mở form register từ login
+      $("#open-register").click(function (e) {
+        e.preventDefault();
+        $("#login-form").hide();
+        $("#register-form").show(300);
+      });
+
+      // mở form login từ register
+      $("#open-login").click(function (e) {
+        e.preventDefault();
+        $("#register-form").hide();
+        $("#login-form").show(300);
+      });
+
+      // nút tắt
+      $("#close-login").click(function () {
+        $("#login-form").fadeOut(300);
+      });
+
+      $("#close-register").click(function () {
+        $("#register-form").fadeOut(300);
+      });
+    });
+
+    // --- PHẦN SLIDESHOW (ảnh tự động đổi) ---
+
+    let slideIndex = 0; // biến đếm vị trí slide hiện tại
+    showSlides(); // gọi hàm để chạy slideshow ngay khi load web
+
+    function showSlides() {
+      // Lấy tất cả các slide (ảnh trong class .slideshow .slide)
+      let slides = document.querySelectorAll(".slideshow .slide");
+
+      // Ẩn tất cả các slide trước
+      slides.forEach((slide) => (slide.style.display = "none"));
+
+      // Tăng chỉ số slide
+      slideIndex++;
+
+      // Nếu quá số lượng slide thì quay lại từ đầu
+      if (slideIndex > slides.length) slideIndex = 1;
+
+      // Hiện slide theo thứ tự (slideIndex - 1 vì mảng bắt đầu từ 0)
+      slides[slideIndex - 1].style.display = "block";
+
+      // Sau 4 giây thì tự động gọi lại hàm -> đổi ảnh tiếp
+      setTimeout(showSlides, 4000);
+    }
+
+    // --- PHẦN HIỆU ỨNG FADE-UP (scroll tới đâu hiện tới đó) ---
+
+    // Lấy tất cả các phần tử có class .fade-up
+    const sections = document.querySelectorAll(".fade-up");
+
+    // Tạo "người quan sát" (IntersectionObserver) để theo dõi khi phần tử xuất hiện trong màn hình
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          // Nếu phần tử đang nằm trong vùng hiển thị (isIntersecting = true)
+          if (entry.isIntersecting) {
+            // Thêm class .show để chạy hiệu ứng CSS
+            entry.target.classList.add("show");
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+    // threshold: 0.2 nghĩa là chỉ cần 20% chiều cao phần tử xuất hiện trên màn hình thì coi như "đã hiện"
+
+    // Đăng ký quan sát từng section
+    sections.forEach((sec) => observer.observe(sec));
+  </script>
+</html>

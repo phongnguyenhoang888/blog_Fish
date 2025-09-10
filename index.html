@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/blog/image/logo.jpg"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/blog/image/logo.jpg"
+    />
+    <!-- hoặc SVG -->
+    <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body>
+     <!--  hộp thông báo -->
+    <section>
+  <div id="notification" class="notification">
+    <span id="message">Đây là thông báo!</span>
+    <span class="close-btn">&times;</span>
+  </div>
+    </section>
+    <!-- listx -->
+    <section>
+      <!--  -->
+      <!-- Overlay -->
+      <!-- Overlay -->
+      <!-- //<div id="overlay" class="overlay"></div> -->
+
+      <!-- Banner / Popup -->
+      <div id="welcome-banner" class="banner">
+        <button id="close-banner" class="close-btn">&times;</button>
+        <h2>Welcome to Our Website!</h2>
+        <img src="image/logo.jpg" alt="" />
+        <p>Enjoy your visit.</p>
+      </div>
+    </section>
+    <!-- khi kick hiện login -->
+    <!-- Nút login -->
+    <section>
+
+    <!-- Overlay -->
+    <div id="overlay" class="overlay"></div>
+    <!-- Form login -->
+    <div id="login-form" class="login-form">
+      <button id="close-login" class="close-btn">&times;</button>
+      <h2>Login</h2>
+      <form>
+        <label for="">Nhập email Or Số điện thoại</label>
+        <input type="email" placeholder="Email" required /><br /><br />
+        <label for="">Nhập email Or Số điện thoại</label>
+        <input type="password" placeholder="Password" required /><br /><br />
+        <button type="submit">Login</button>
+      </form>
+      <a class="resetpass btn" href="">Quên Mật Khẩu</a>
+      <a class="resetpass btn" id="open-register" href="javascript:void(0)"
+        >Đăng ký tài khoản</a
+      >
+    
+    </div>
+    <!--  -->
+    <!-- form register -->
+    <div id="register-form" class="register-form">
+      <button id="close-register" class="close-btn">&times;</button>
+      <h2>Register</h2>
+      <form>
+        <label for="">Nhập Tên Người dùng</label>
+        <input type="name" placeholder="name" required /><br /><br />
+        <label for="">Nhập email Or Số điện thoại</label>
+        <input type="email" placeholder="Email" required /><br /><br />
+        <label for="">Nhập Pass</label>
+        <input type="password" placeholder="Password" required /><br /><br />
+        <label for="">Nhập lại Pass</label>
+        <input type="password" placeholder="Password" required /><br /><br />
+        <button type="submit">Login</button>
+      </form>
+      <a class="resetpass btn" href="">Quên Mật Khẩu</a>
+      <a class="resetpass btn" id="open-login" href="javascript:void(0)"
+        >Đăng nhập</a
+      >
+    
+    </div>
+    </section>
+    <!-- list đầu -->
+    <div class="header">
+      <div class="container">
+        <div class="intro">
+          <div class="intro-left">
+            <p><i class="fa-solid fa-envelope"></i> Admin@gmail.com</p>
+            <p>
+              <i class="fa-solid fa-location-dot"></i> Đại Nghĩa, Đại Lộc, Quảng
+              Nam
+            </p>
+          </div>
+          <div class="intro-right">
+            <a href=""><i class="fa-brands fa-facebook"></i></a>
+            <a href=""><i class="fa-brands fa-square-instagram"></i></a>
+            <a href=""><i class="fa-brands fa-tiktok"></i></a>
+            <a href=""><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="sss">
+          <div class="left">
+            <a href="index.html"><img class="logo" src="image/logo.jpg" alt="" /></a>
+            <nav class="menu">
+              <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+              <a href="blog.html">Blog</a>
+              <a href="#">Mục Yêu Thích</a>
+              <a href="#">Pages</a>
+              <a href="#">Cart(3)</a>
+            </nav>
+          </div>
+
+          <div class="login">
+            <a id="login-btn" href=""
+              ><i class="fa-solid fa-right-to-bracket"></i> Login</a
+            >
+            <a id="register-btn" href=""
+              ><i class="fa-solid fa-right-to-bracket"></i> Register</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- slibar -->
+    <section class="slideshow fade-up">
+      <div class="slide fade">
+        <img src="image/banner.jpg" alt="Fishing 1" />
+        <div class="text">Conment Nào Các Ae</div>
+      </div>
+      <div class="slide fade">
+        <img src="image/baner2.jpg" alt="Fishing 2" />
+        <div class="text">Conment Nào Các Ae</div>
+      </div>
+      <div class="slide fade">
+        <img src="image/banner3.jpg" alt="Fishing 3" />
+        <div class="text">Conment Nào Các Ae</div>
+      </div>
+    </section>
+    <!-- nav demo  gioi thieu -->
+    <section class="post-fact fade-up">
+      <div class="section fade-up">
+        <img src="image/slide3.jpg" alt="Worker" />
+        <div>
+          <h2>We’ve been working in the industry for 20 years</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+          <a href="#" class="btn"
+            >Learn more <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
+      </div>
+      <!-- Section 2 -->
+      <div class="section fade-up">
+        <div>
+          <h2>We’re a professional team offering the best services</h2>
+          <div class="feature">
+            <strong>Fast and reliable</strong>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </div>
+          <div class="feature">
+            <strong>Skill & trained team</strong>
+            <p>
+              Dolor sit amet consectetur adipisicing elit. Voluptatum, dolorum!
+            </p>
+          </div>
+          <a href="#" class="highlight"
+            >Get a quote <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
+        <img src="image/baner2.jpg" alt="Worker 2" />
+      </div>
+      <div class="section fade-up">
+        <img src="image/post1.jpg" alt="Worker 2" />
+        <div>
+          <h2>We’re a professional team offering the best services</h2>
+          <div class="feature">
+            <strong>Fast and reliable</strong>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </div>
+          <div class="feature">
+            <strong>Skill & trained team</strong>
+            <p>
+              Dolor sit amet consectetur adipisicing elit. Voluptatum, dolorum!
+            </p>
+          </div>
+          <a href="#" class="highlight"
+            >Get a quote <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
+      </div>
+      <div class="line"></div>
+    </section>
+    <!-- các bài post nổi  -->
+
+    <section class="top-post fade-up">
+      <div class="import-btn">
+        <a href="trang-moi.html" class="btn-sm btn">Đi tới trang mới</a>
+        <h2>Explore our wide range of services</h2>
+        <p class="idsss">
+          Fishing is not just about catching fish, it's about enjoying the peace
+          of nature.
+        </p>
+      </div>
+    </section>
+    <section class="blog-section fade-up">
+      <div class="blog-header">
+        <h2>Fishing Latest Blog Posts</h2>
+        <button class="btn">See All Blog Posts</button>
+      </div>
+
+      <div class="blog-container">
+        <!-- Left big blogs -->
+        <div class="blog-left">
+          <div class="blog-card big">
+            <img src="image/daiwa.jpg" alt="" />
+
+            <div class="blog-info">
+              <span class="date">08-11-2021</span>
+              <span class="category">Category</span>
+              <h3>Believing neglected so so allowance existence departure.</h3>
+              <p>
+                Blessing welcomed ladyship she met humoured sir breeding her.
+                Six curiosity day assurance bed necessary.
+              </p>
+            </div>
+            <a href="#" class="on-left btn"
+              >Learn more <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+
+          <div class="blog-card big">
+            <img src="image/maydung.jpg" alt="" />
+
+            <div class="blog-info">
+              <span class="date">08-11-2021</span>
+              <span class="category">Category</span>
+              <h3>
+                In design active temper be uneasy. Thirty for remove plenty
+                regard you.
+              </h3>
+              <p>
+                Yet preference connection unpleasant yet melancholy but end
+                appearance. And excellence partiality estimating terminated day
+                everything.
+              </p>
+            </div>
+            <a href="#" class="on-left btn"
+              >Learn more <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- Right small blogs -->
+        <!-- <div class="blog-right">
+      <div class="blog-card small">
+        <img src="image/banner3.jpg" alt="">
+        <div class="blog-info">
+          <span class="date">08-11-2021</span> <span class="category">Category</span>
+          <h4>Partiality on or continuing in particular principles</h4>
+        </div>
+      </div>
+
+      <div class="blog-card small">
+        <img src="image/banner.jpg" alt="">
+        <div class="blog-info">
+          <span class="date">08-11-2021</span> <span class="category">Category</span>
+          <h4>Do believing oh disposing to supported allowance we.</h4>
+        </div>
+      </div>
+
+       <div class="blog-card small">
+        <img src="image/banner.jpg" alt="">
+        <div class="blog-info">
+          <span class="date">08-11-2021</span> <span class="category">Category</span>
+          <h4>Do believing oh disposing to supported allowance we.</h4>
+        </div>
+      </div>  <div class="blog-card small">
+        <img src="image/banner.jpg" alt="">
+        <div class="blog-info">
+          <span class="date">08-11-2021</span> <span class="category">Category</span>
+          <h4>Do believing oh disposing to supported allowance we.</h4>
+        </div>
+      </div>
+
+      
+    </div> -->
+      </div>
+    </section>
+    <section>
+      <div class="merconten fade-up">
+        <button class="witn btn">Our Server</button>
+
+        <div class="gt">
+          <img class="banour" src="image/bannerOur.jpg" alt="" />
+
+          <div class="bann-left">
+            <img
+              class="imgooo"
+              style="width: 100px; height: 100px"
+              src="image/logo.jpg"
+              alt=""
+            />
+          </div>
+          <div class="banuj">
+            <p>
+              Get a Budget Today for you
+              <span style="color: yellow">New project</span>!
+            </p>
+            <button class="banuj-btn btn">
+              Lean More <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+
+          <div class="ba-right">
+            <p class="left-call">Call Us</p>
+          </div>
+          <div class="baty-right">
+            <p>(+84) 0399 265 172</p>
+          </div>
+          <div class="email-right">
+            <p>Email Us</p>
+          </div>
+          <div class="contact-right">
+            <p>Admin@gmail.com</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="">
+      <footer class="footer">
+        <div class="footer-container">
+          <!-- Logo & Giới thiệu -->
+          <div class="footer-about">
+            <img
+              src="image/logo.jpg"
+              alt="Fishing Blog Logo"
+              class="footer-logo"
+            />
+            <p>Chia sẻ kinh nghiệm, mẹo câu cá và những chuyến đi thú vị.</p>
+            <p>
+              Fishing is not just a hobby, it’s a way to relax and connect with
+              nature.
+            </p>
+          </div>
+
+          <!-- Menu nhanh -->
+          <div class="footer-links">
+            <h3>Menu</h3>
+            <ul>
+              <li><a href="#">Trang chủ</a></li>
+              <li><a href="#">Bài viết</a></li>
+              <li><a href="#">Hướng dẫn</a></li>
+              <li><a href="#">404</a></li>
+              <li><a href="#">API</a></li>
+              <li><a href="#">listen</a></li>
+              <li><a href="#">Project</a></li>
+              <li><a href="#">blog single</a></li>
+            </ul>
+          </div>
+
+          <!-- Liên hệ & Mạng xã hội -->
+          <div class="footer-contact">
+            <h3>Liên hệ</h3>
+            <p>Email: contact@fishingblog.com</p>
+            <p>SĐT: 0123 456 789</p>
+            <div class="footer-social">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Fishing Blog. All rights reserved.</p>
+        </div>
+      </footer>
+    </section>
+  </body>
+  <!-- Nhúng jQuery từ CDN của jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+
+  <script>
+    // Hiển thị banner ngay khi load trang
+    $(document).ready(function () {
+      // Hiển thị banner + overlay khi load trang
+      $("#overlay, #welcome-banner").show(500);
+
+      // Click nút tắt
+      $("#close-banner").click(function () {
+        $("#overlay, #welcome-banner").fadeOut(500);
+      });
+
+      // Click ngoài banner (overlay) cũng tắt
+      $("#overlay").click(function () {
+        $("#overlay, #welcome-banner").fadeOut(500);
+      });
+    });
+    $(document).ready(function () {
+      // mở form login
+      $("#login-btn").click(function (e) {
+        e.preventDefault();
+        $("#register-form").hide();
+        $("#login-form").show(300);
+      });
+
+      $("#register-btn").click(function (e) {
+        e.preventDefault();
+        $("#register-form").show();
+        $("#login-form").hide(300);
+      });
+
+      // mở form register từ login
+      $("#open-register").click(function (e) {
+        e.preventDefault();
+        $("#login-form").hide();
+        $("#register-form").show(300);
+      });
+
+      // mở form login từ register
+      $("#open-login").click(function (e) {
+        e.preventDefault();
+        $("#register-form").hide();
+        $("#login-form").show(300);
+      });
+
+      // nút tắt
+      $("#close-login").click(function () {
+        $("#login-form").fadeOut(300);
+      });
+     
+
+      $("#close-register").click(function () {
+        $("#register-form").fadeOut(300);
+      });
+    });
+
+    // --- PHẦN SLIDESHOW (ảnh tự động đổi) ---
+
+    let slideIndex = 0; // biến đếm vị trí slide hiện tại
+    showSlides(); // gọi hàm để chạy slideshow ngay khi load web
+
+    function showSlides() {
+      // Lấy tất cả các slide (ảnh trong class .slideshow .slide)
+      let slides = document.querySelectorAll(".slideshow .slide");
+
+      // Ẩn tất cả các slide trước
+      slides.forEach((slide) => (slide.style.display = "none"));
+
+      // Tăng chỉ số slide
+      slideIndex++;
+
+      // Nếu quá số lượng slide thì quay lại từ đầu
+      if (slideIndex > slides.length) slideIndex = 1;
+
+      // Hiện slide theo thứ tự (slideIndex - 1 vì mảng bắt đầu từ 0)
+      slides[slideIndex - 1].style.display = "block";
+
+      // Sau 4 giây thì tự động gọi lại hàm -> đổi ảnh tiếp
+      setTimeout(showSlides, 4000);
+    }
+
+    // --- PHẦN HIỆU ỨNG FADE-UP (scroll tới đâu hiện tới đó) ---
+
+    // Lấy tất cả các phần tử có class .fade-up
+    const sections = document.querySelectorAll(".fade-up");
+
+    // Tạo "người quan sát" (IntersectionObserver) để theo dõi khi phần tử xuất hiện trong màn hình
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          // Nếu phần tử đang nằm trong vùng hiển thị (isIntersecting = true)
+          if (entry.isIntersecting) {
+            // Thêm class .show để chạy hiệu ứng CSS
+            entry.target.classList.add("show");
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+    // threshold: 0.2 nghĩa là chỉ cần 20% chiều cao phần tử xuất hiện trên màn hình thì coi như "đã hiện"
+
+    // Đăng ký quan sát từng section
+    sections.forEach((sec) => observer.observe(sec));
+  </script>
+</html>
